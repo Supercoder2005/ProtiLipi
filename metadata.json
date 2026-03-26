@@ -1,0 +1,7 @@
+{
+  "name": "Proti-Lipi (প্রতিলিপি)",
+  "description": "A high-precision Bengali OCR tool that extracts text from images and converts them into editable Word formats without any loss of data.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
